@@ -1,0 +1,25 @@
+name: Test feedback
+description: Report a pass or fail from testing a specific Compy build.
+body:
+  - type: input
+    id: tracking-reference
+    attributes:
+      label: Related issue or pull request
+      description: Enter the issue or PR number or link.
+  - type: input
+    id: build
+    attributes:
+      label: Exact build tested
+      description: Include the build link or identifier and the source commit if known. For a source test, include the commit SHA.
+  - type: dropdown
+    id: result
+    attributes:
+      label: Test result
+      options:
+        - Pass
+        - Fail
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps and observations
+      description: List what you tried, what happened, and for a failure how to reproduce it.

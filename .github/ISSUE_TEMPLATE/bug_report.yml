@@ -1,0 +1,41 @@
+name: Bug report
+description: Report a problem in a Compy build.
+labels: [bug]
+body:
+  - type: input
+    id: build
+    attributes:
+      label: Compy version and build identity
+      description: Include the version and the build link or source commit if available.
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Build channel
+      options:
+        - Stable
+        - Nightly
+        - PR preview
+        - Source
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      description: Include the OS version.
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: List the steps and any project or settings needed to reproduce the bug.
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+  - type: upload
+    id: evidence
+    attributes:
+      label: Attachments and logs (optional)
+      description: Attach relevant logs, screenshots, or a small reproduction. Remove credentials before uploading.
